@@ -1,0 +1,22 @@
+{
+  "name": "zenova-updates",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "test": "node --test tests/*.test.js",
+    "repo:build": "bash scripts/build-apt-repo.sh",
+    "repo:publish": "node scripts/publish-blob.mjs"
+  },
+  "dependencies": {
+    "@vercel/blob": "^1.1.1",
+    "next": "^15.5.9",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {}
+}
